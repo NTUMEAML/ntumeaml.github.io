@@ -7,7 +7,7 @@ related_posts: false
 pagefind: true
 ---
 
-台北信義遠百信義 A13 涮乃葉 SYABU-YO
+台北遠百信義 A13 涮乃葉 SYABU-YO
 
 <div class="row">
   <div class="col-sm mt-3 mt-md-0">
